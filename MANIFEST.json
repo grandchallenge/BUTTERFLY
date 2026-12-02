@@ -1,5 +1,10 @@
 [
   {
+    "path": ".gcl/agent-continuity.json",
+    "bytes": 1042,
+    "sha256": "83f8d070776f8805754cea46df36243358c27b27c0a9eff397ed8e1333b364e0"
+  },
+  {
     "path": ".ghos-routing/workflows.json",
     "bytes": 1468,
     "sha256": "176dcc3ae4cf084671397ceafa9c6b84aa9fbb7df254a0e7d693d624d1062468"
@@ -31,8 +36,8 @@
   },
   {
     "path": ".github/workflows/ci.yml",
-    "bytes": 2317,
-    "sha256": "60252c8f8f8011d07b1de562d4be5c18a994efbbee2fe2074b4b1088101294f8"
+    "bytes": 2489,
+    "sha256": "081155a3da0f6699033ea2ac825bc766c5ef2940efe6796a7db59983bd59f11d"
   },
   {
     "path": ".github/workflows/ghos-routing-enforcement.yml",
@@ -46,8 +51,8 @@
   },
   {
     "path": "AGENTS.md",
-    "bytes": 3477,
-    "sha256": "b73cd3002829a06f127b9169b7f129ad72e7e8c8ab8252ea32e1de73143cfd73"
+    "bytes": 4026,
+    "sha256": "17bf5b8e2b4d19062b019843b39570e9a39162f2a0bdfaed409b5caf7f50712c"
   },
   {
     "path": "ARCHITECTURE.md",
@@ -355,6 +360,11 @@
     "sha256": "15fd78d1643931f47985d3ef27ae20b6c1ce7be2c432a8025a5a78796580dcf9"
   },
   {
+    "path": "schemas/agent_continuity_adoption.schema.json",
+    "bytes": 1607,
+    "sha256": "2eff594ce690448bb71cae15ec362b0eb5bb09d3488d51cfe59f77179568b552"
+  },
+  {
     "path": "schemas/agent_review.schema.json",
     "bytes": 850,
     "sha256": "37e46f4563ea061dde756a9ce0820199d388654208e17439c61d5361c6886ee0"
@@ -378,6 +388,11 @@
     "path": "scripts/run_all_smoke.py",
     "bytes": 378,
     "sha256": "7befdff0a00188601f49ec7c7da2f893b2012d3cfac2dffcd0072e34805d2501"
+  },
+  {
+    "path": "scripts/validate_agent_continuity_adoption.py",
+    "bytes": 1853,
+    "sha256": "bca1dc1d3f375dabc17249f08f6141beccc64d15001ff3c0ccd80bef14e18b90"
   },
   {
     "path": "src/bclosure/__init__.py",
