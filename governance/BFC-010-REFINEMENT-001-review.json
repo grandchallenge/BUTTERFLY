@@ -1,0 +1,16 @@
+{
+  "work_package": "BFC-010",
+  "artifact": "artifacts/BFC-010-REFINEMENT-001.json",
+  "subject_commit": "7fb37c1709364c170f8b4381f62789ec53a07072",
+  "artifact_sha256": "e9b196b8ea46a70f0b4400114368d6ab11b56c31c9bb1f9817ac52f7ade88efb",
+  "replay": "python scripts/run_bfc010_refinement.py with OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1, Windows project .venv, unpinned",
+  "reviews": [
+    {"role":"Verifier","logical_pass_id":"BFC010-REFINE-V1","status":"approved","evidence":"Repeat run produced identical bytes. All 256 refined ranks matched explicit SVD. All 37 local tests passed and the three smoke decisions replayed."},
+    {"role":"Adversary","logical_pass_id":"BFC010-REFINE-A1","mode":"non_authoring_read_only","status":"approved","evidence":"The 513-dimensional identity stopped at width 12 with a censored result. Dense controls required full block width 32 or 40. The relative threshold uses the projected leading singular value; a censored count describes observed directions and cannot certify full-block numerical rank."},
+    {"role":"Referee","logical_pass_id":"BFC010-REFINE-R1","mode":"non_authoring_read_only","status":"approved","evidence":"The ADR-0005 bounded gate passes. Across 256 trials the default consumed 768 forward and 768 adjoint calls. Refinement consumed 4992 forward and 10752 adjoint calls. Low-rank work and all budget decisions matched their default counterparts."}
+  ],
+  "unresolved_obligations":[
+    "Test decay and clustered spectra near the relative threshold using sampled complementary blocks and repeated sketches.",
+    "Qualify uncertainty and scaling before broader BFC-010 acceptance."
+  ]
+}
