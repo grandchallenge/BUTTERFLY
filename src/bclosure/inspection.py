@@ -35,6 +35,7 @@ def inspect_closure(
     blocks_per_level: int | None = 16,
     oversampling: int = 8,
     seed: int = 0,
+    max_refinement_width: int | None = None,
 ) -> ClosureReport:
     if blocks_per_level is not None and blocks_per_level <= 0:
         raise ValueError("blocks_per_level must be positive or None")
@@ -64,6 +65,7 @@ def inspect_closure(
                     rank_budget=rank_budget,
                     oversampling=oversampling,
                     seed=seed + 104729 * level + pair_idx,
+                    max_refinement_width=max_refinement_width,
                 )
             )
 
@@ -78,6 +80,8 @@ def inspect_closure(
         if accepted
         else f"measured maximum complementary rank {max_rank} exceeds budget {rank_budget}"
     )
+    if any(e.rank_censored for e in estimates):
+        reason += f"; a saturated sketch observed at least {max(e.rank for e in estimates if e.rank_censored)} directions"
     return ClosureReport(
         operator_fingerprint=operator.fingerprint(),
         tolerance=tolerance,

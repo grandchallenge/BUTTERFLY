@@ -12,6 +12,7 @@
       "properties": {
         "tolerance": {"type": "number", "exclusiveMinimum": 0},
         "rank_budget": {"type": "integer", "minimum": 1},
+        "max_refinement_width": {"type": ["integer", "null"], "minimum": 1},
         "blocks_per_level": {"type": ["integer", "null"], "minimum": 1},
         "seed": {"type": "integer"}
       }

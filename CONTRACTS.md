@@ -29,6 +29,13 @@ acceptance:
 
 A report must include all sampled block coordinates, dimensions, estimated ranks, singular values or sketches, tail energies, and random seeds.
 
+Budget inspection uses one sketch per randomized block by default.
+When a caller needs a rank magnitude, set `inspection.max_refinement_width`
+to bound successive sketch widths. Each block reports `sketch_widths` and
+`rank_censored`. When censored, interpret its integer rank as “at least this
+many directions observed at the projected threshold.” Exact-SVD blocks have
+an empty width history. See [ADR-0005](docs/decisions/ADR-0005_CENSORED_RANK.md).
+
 ## ButterflyFactorContract
 
 Each factor declares:
