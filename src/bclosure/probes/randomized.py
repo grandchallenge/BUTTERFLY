@@ -25,7 +25,7 @@ def _materialize_block(
 ) -> NDArray[Any]:
     explicit = getattr(operator, "matrix", None)
     if explicit is not None:
-        return np.asarray(explicit)[np.ix_(rows, cols)]
+        return np.asarray(np.asarray(explicit)[np.ix_(rows, cols)])
     basis = np.zeros((operator.shape[1], len(cols)), dtype=operator.dtype)
     basis[cols, np.arange(len(cols))] = 1
     return operator.matmat(basis)[rows, :]
@@ -50,6 +50,8 @@ def estimate_block_rank(
         raise ValueError("tolerance must be positive")
     if rank_budget <= 0:
         raise ValueError("rank_budget must be positive")
+    if oversampling < 0:
+        raise ValueError("oversampling must be nonnegative")
     m, n = len(rows), len(cols)
     if m == 0 or n == 0:
         return BlockRankEstimate(0, np.zeros(0), 0.0, tuple(rows), tuple(cols))
@@ -59,7 +61,8 @@ def estimate_block_rank(
         singular = np.linalg.svd(block, compute_uv=False).astype(np.float64)
     else:
         rng = np.random.default_rng(seed)
-        width = min(n, rank_budget + oversampling)
+        # A budget-wide sketch cannot witness the first excess singular direction.
+        width = min(n, rank_budget + max(1, oversampling))
         omega_local = rng.standard_normal((n, width))
         omega = np.zeros((operator.shape[1], width), dtype=operator.dtype)
         omega[cols, :] = omega_local

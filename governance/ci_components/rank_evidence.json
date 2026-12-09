@@ -1,0 +1,13 @@
+{
+  "contract_id": "GCL-CIR-001",
+  "version": "1.0.0",
+  "component_id": "rank_evidence",
+  "owner": "BUTTERFLY Verifier",
+  "paths": {
+    "exact": ["src/bclosure/inspection.py", "src/bclosure/certification.py", "src/bclosure/probes/randomized.py", "tests/test_minimum_evidence.py"],
+    "prefixes": [],
+    "test_prefixes": []
+  },
+  "depends_on": [],
+  "checks": ["butterfly-quality-pytest"]
+}

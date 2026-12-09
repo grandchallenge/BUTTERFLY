@@ -1,0 +1,3620 @@
+{
+  "protocol": "ADR-0004",
+  "command": "python scripts/run_bfc010_study.py",
+  "source_commit": "e2067f6b627080bbebcc5161c3444c41f541df73",
+  "python": "3.12.10",
+  "numpy": "1.26.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 158 Stepping 13, GenuineIntel",
+  "uv_lock": "absent",
+  "identity_513": {
+    "exact_rank": 513,
+    "estimated_rank": 3,
+    "relative_error": 0.9941520467836257,
+    "decision": "reject"
+  },
+  "families": {
+    "low_rank": {
+      "trials": 128,
+      "accept": 128,
+      "reject": 0,
+      "inconclusive": 0,
+      "median_relative_error": 0.0
+    },
+    "dense": {
+      "trials": 128,
+      "accept": 0,
+      "reject": 128,
+      "inconclusive": 0,
+      "median_relative_error": 0.915625
+    }
+  },
+  "pooled_median_relative_error": 0.453125,
+  "gate": "no_go",
+  "trials": [
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 0,
+      "sketch_seed": 1000,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 1,
+      "sketch_seed": 1001,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 2,
+      "sketch_seed": 1002,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 3,
+      "sketch_seed": 1003,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 4,
+      "sketch_seed": 1004,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 5,
+      "sketch_seed": 1005,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 6,
+      "sketch_seed": 1006,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 7,
+      "sketch_seed": 1007,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 8,
+      "sketch_seed": 1008,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 9,
+      "sketch_seed": 1009,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 10,
+      "sketch_seed": 1010,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 11,
+      "sketch_seed": 1011,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 12,
+      "sketch_seed": 1012,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 13,
+      "sketch_seed": 1013,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 14,
+      "sketch_seed": 1014,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 15,
+      "sketch_seed": 1015,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 16,
+      "sketch_seed": 1016,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 17,
+      "sketch_seed": 1017,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 18,
+      "sketch_seed": 1018,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 19,
+      "sketch_seed": 1019,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 20,
+      "sketch_seed": 1020,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 21,
+      "sketch_seed": 1021,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 22,
+      "sketch_seed": 1022,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 23,
+      "sketch_seed": 1023,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 24,
+      "sketch_seed": 1024,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 25,
+      "sketch_seed": 1025,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 26,
+      "sketch_seed": 1026,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 27,
+      "sketch_seed": 1027,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 28,
+      "sketch_seed": 1028,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 29,
+      "sketch_seed": 1029,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 30,
+      "sketch_seed": 1030,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 31,
+      "sketch_seed": 1031,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 32,
+      "sketch_seed": 1032,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 33,
+      "sketch_seed": 1033,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 34,
+      "sketch_seed": 1034,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 35,
+      "sketch_seed": 1035,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 36,
+      "sketch_seed": 1036,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 37,
+      "sketch_seed": 1037,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 38,
+      "sketch_seed": 1038,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 39,
+      "sketch_seed": 1039,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 40,
+      "sketch_seed": 1040,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 41,
+      "sketch_seed": 1041,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 42,
+      "sketch_seed": 1042,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 43,
+      "sketch_seed": 1043,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 44,
+      "sketch_seed": 1044,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 45,
+      "sketch_seed": 1045,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 46,
+      "sketch_seed": 1046,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 47,
+      "sketch_seed": 1047,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 48,
+      "sketch_seed": 1048,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 49,
+      "sketch_seed": 1049,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 50,
+      "sketch_seed": 1050,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 51,
+      "sketch_seed": 1051,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 52,
+      "sketch_seed": 1052,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 53,
+      "sketch_seed": 1053,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 54,
+      "sketch_seed": 1054,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 55,
+      "sketch_seed": 1055,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 56,
+      "sketch_seed": 1056,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 57,
+      "sketch_seed": 1057,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 58,
+      "sketch_seed": 1058,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 59,
+      "sketch_seed": 1059,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 60,
+      "sketch_seed": 1060,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 61,
+      "sketch_seed": 1061,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 62,
+      "sketch_seed": 1062,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 63,
+      "sketch_seed": 1063,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 0,
+      "sketch_seed": 1000,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 1,
+      "sketch_seed": 1001,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 2,
+      "sketch_seed": 1002,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 3,
+      "sketch_seed": 1003,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 4,
+      "sketch_seed": 1004,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 5,
+      "sketch_seed": 1005,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 6,
+      "sketch_seed": 1006,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 7,
+      "sketch_seed": 1007,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 8,
+      "sketch_seed": 1008,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 9,
+      "sketch_seed": 1009,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 10,
+      "sketch_seed": 1010,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 11,
+      "sketch_seed": 1011,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 12,
+      "sketch_seed": 1012,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 13,
+      "sketch_seed": 1013,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 14,
+      "sketch_seed": 1014,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 15,
+      "sketch_seed": 1015,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 16,
+      "sketch_seed": 1016,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 17,
+      "sketch_seed": 1017,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 18,
+      "sketch_seed": 1018,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 19,
+      "sketch_seed": 1019,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 20,
+      "sketch_seed": 1020,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 21,
+      "sketch_seed": 1021,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 22,
+      "sketch_seed": 1022,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 23,
+      "sketch_seed": 1023,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 24,
+      "sketch_seed": 1024,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 25,
+      "sketch_seed": 1025,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 26,
+      "sketch_seed": 1026,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 27,
+      "sketch_seed": 1027,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 28,
+      "sketch_seed": 1028,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 29,
+      "sketch_seed": 1029,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 30,
+      "sketch_seed": 1030,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 31,
+      "sketch_seed": 1031,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 32,
+      "sketch_seed": 1032,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 33,
+      "sketch_seed": 1033,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 34,
+      "sketch_seed": 1034,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 35,
+      "sketch_seed": 1035,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 36,
+      "sketch_seed": 1036,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 37,
+      "sketch_seed": 1037,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 38,
+      "sketch_seed": 1038,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 39,
+      "sketch_seed": 1039,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 40,
+      "sketch_seed": 1040,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 41,
+      "sketch_seed": 1041,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 42,
+      "sketch_seed": 1042,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 43,
+      "sketch_seed": 1043,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 44,
+      "sketch_seed": 1044,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 45,
+      "sketch_seed": 1045,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 46,
+      "sketch_seed": 1046,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 47,
+      "sketch_seed": 1047,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 48,
+      "sketch_seed": 1048,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 49,
+      "sketch_seed": 1049,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 50,
+      "sketch_seed": 1050,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 51,
+      "sketch_seed": 1051,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 52,
+      "sketch_seed": 1052,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 53,
+      "sketch_seed": 1053,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 54,
+      "sketch_seed": 1054,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 55,
+      "sketch_seed": 1055,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 56,
+      "sketch_seed": 1056,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 57,
+      "sketch_seed": 1057,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 58,
+      "sketch_seed": 1058,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 59,
+      "sketch_seed": 1059,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 60,
+      "sketch_seed": 1060,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 61,
+      "sketch_seed": 1061,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 62,
+      "sketch_seed": 1062,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "low_rank",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 63,
+      "sketch_seed": 1063,
+      "exact_rank": 2,
+      "estimated_rank": 2,
+      "relative_error": 0.0,
+      "decision": "accept"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 0,
+      "sketch_seed": 1000,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 1,
+      "sketch_seed": 1001,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 2,
+      "sketch_seed": 1002,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 3,
+      "sketch_seed": 1003,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 4,
+      "sketch_seed": 1004,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 5,
+      "sketch_seed": 1005,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 6,
+      "sketch_seed": 1006,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 7,
+      "sketch_seed": 1007,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 8,
+      "sketch_seed": 1008,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 9,
+      "sketch_seed": 1009,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 10,
+      "sketch_seed": 1010,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 11,
+      "sketch_seed": 1011,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 12,
+      "sketch_seed": 1012,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 13,
+      "sketch_seed": 1013,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 14,
+      "sketch_seed": 1014,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 15,
+      "sketch_seed": 1015,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 16,
+      "sketch_seed": 1016,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 17,
+      "sketch_seed": 1017,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 18,
+      "sketch_seed": 1018,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 19,
+      "sketch_seed": 1019,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 20,
+      "sketch_seed": 1020,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 21,
+      "sketch_seed": 1021,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 22,
+      "sketch_seed": 1022,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 23,
+      "sketch_seed": 1023,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 24,
+      "sketch_seed": 1024,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 25,
+      "sketch_seed": 1025,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 26,
+      "sketch_seed": 1026,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 27,
+      "sketch_seed": 1027,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 28,
+      "sketch_seed": 1028,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 29,
+      "sketch_seed": 1029,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 30,
+      "sketch_seed": 1030,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 31,
+      "sketch_seed": 1031,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 32,
+      "sketch_seed": 1032,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 33,
+      "sketch_seed": 1033,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 34,
+      "sketch_seed": 1034,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 35,
+      "sketch_seed": 1035,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 36,
+      "sketch_seed": 1036,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 37,
+      "sketch_seed": 1037,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 38,
+      "sketch_seed": 1038,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 39,
+      "sketch_seed": 1039,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 40,
+      "sketch_seed": 1040,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 41,
+      "sketch_seed": 1041,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 42,
+      "sketch_seed": 1042,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 43,
+      "sketch_seed": 1043,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 44,
+      "sketch_seed": 1044,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 45,
+      "sketch_seed": 1045,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 46,
+      "sketch_seed": 1046,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 47,
+      "sketch_seed": 1047,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 48,
+      "sketch_seed": 1048,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 49,
+      "sketch_seed": 1049,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 50,
+      "sketch_seed": 1050,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 51,
+      "sketch_seed": 1051,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 52,
+      "sketch_seed": 1052,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 53,
+      "sketch_seed": 1053,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 54,
+      "sketch_seed": 1054,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 55,
+      "sketch_seed": 1055,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 56,
+      "sketch_seed": 1056,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 57,
+      "sketch_seed": 1057,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 58,
+      "sketch_seed": 1058,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 59,
+      "sketch_seed": 1059,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 60,
+      "sketch_seed": 1060,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 61,
+      "sketch_seed": 1061,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 62,
+      "sketch_seed": 1062,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        40,
+        40
+      ],
+      "dtype": "float64",
+      "matrix_seed": 63,
+      "sketch_seed": 1063,
+      "exact_rank": 40,
+      "estimated_rank": 3,
+      "relative_error": 0.925,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 0,
+      "sketch_seed": 1000,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 1,
+      "sketch_seed": 1001,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 2,
+      "sketch_seed": 1002,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 3,
+      "sketch_seed": 1003,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 4,
+      "sketch_seed": 1004,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 5,
+      "sketch_seed": 1005,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 6,
+      "sketch_seed": 1006,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 7,
+      "sketch_seed": 1007,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 8,
+      "sketch_seed": 1008,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 9,
+      "sketch_seed": 1009,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 10,
+      "sketch_seed": 1010,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 11,
+      "sketch_seed": 1011,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 12,
+      "sketch_seed": 1012,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 13,
+      "sketch_seed": 1013,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 14,
+      "sketch_seed": 1014,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 15,
+      "sketch_seed": 1015,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 16,
+      "sketch_seed": 1016,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 17,
+      "sketch_seed": 1017,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 18,
+      "sketch_seed": 1018,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 19,
+      "sketch_seed": 1019,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 20,
+      "sketch_seed": 1020,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 21,
+      "sketch_seed": 1021,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 22,
+      "sketch_seed": 1022,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 23,
+      "sketch_seed": 1023,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 24,
+      "sketch_seed": 1024,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 25,
+      "sketch_seed": 1025,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 26,
+      "sketch_seed": 1026,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 27,
+      "sketch_seed": 1027,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 28,
+      "sketch_seed": 1028,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 29,
+      "sketch_seed": 1029,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 30,
+      "sketch_seed": 1030,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 31,
+      "sketch_seed": 1031,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 32,
+      "sketch_seed": 1032,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 33,
+      "sketch_seed": 1033,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 34,
+      "sketch_seed": 1034,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 35,
+      "sketch_seed": 1035,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 36,
+      "sketch_seed": 1036,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 37,
+      "sketch_seed": 1037,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 38,
+      "sketch_seed": 1038,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 39,
+      "sketch_seed": 1039,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 40,
+      "sketch_seed": 1040,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 41,
+      "sketch_seed": 1041,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 42,
+      "sketch_seed": 1042,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 43,
+      "sketch_seed": 1043,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 44,
+      "sketch_seed": 1044,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 45,
+      "sketch_seed": 1045,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 46,
+      "sketch_seed": 1046,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 47,
+      "sketch_seed": 1047,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 48,
+      "sketch_seed": 1048,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 49,
+      "sketch_seed": 1049,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 50,
+      "sketch_seed": 1050,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 51,
+      "sketch_seed": 1051,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 52,
+      "sketch_seed": 1052,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 53,
+      "sketch_seed": 1053,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 54,
+      "sketch_seed": 1054,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 55,
+      "sketch_seed": 1055,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 56,
+      "sketch_seed": 1056,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 57,
+      "sketch_seed": 1057,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 58,
+      "sketch_seed": 1058,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 59,
+      "sketch_seed": 1059,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 60,
+      "sketch_seed": 1060,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 61,
+      "sketch_seed": 1061,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 62,
+      "sketch_seed": 1062,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    },
+    {
+      "family": "dense",
+      "shape": [
+        32,
+        48
+      ],
+      "dtype": "complex128",
+      "matrix_seed": 63,
+      "sketch_seed": 1063,
+      "exact_rank": 32,
+      "estimated_rank": 3,
+      "relative_error": 0.90625,
+      "decision": "reject"
+    }
+  ]
+}
