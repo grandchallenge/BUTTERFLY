@@ -1,8 +1,10 @@
-# When is a closer look worth the cost?
+# When can BUTTERFLY stop counting?
+
+Large matrices can be expensive to apply repeatedly. BUTTERFLY looks for parts of a matrix that a few independent patterns can describe accurately. Reusing those patterns could reduce the work in later calculations. Looking for them also costs work, so this study asked when it is worth stopping the search.
 
 [![Charts comparing the work and accuracy of the quick and detailed tests](BFC-010-rank-results.png)](BFC-010-rank-results.pdf)
 
-**Decision.** Use the quick test when the question is “Can two patterns describe this block?” Ask for a more detailed count only when that count would change the next decision. The quick test gave the right yes-or-no answer on all 256 examples we tried. We still need to test cases close to the cutoff.
+**Conclusion.** Keep the quick test as the first step. In this experiment the limit was two patterns. As soon as the test found a third, it had enough evidence to rule the block out. Counting the remaining patterns changed none of the 256 decisions. Before a compiler relies on the screen to choose a simpler calculation, we need to measure how often it overlooks a faint third pattern that affects accuracy.
 
 ## What we tested
 
