@@ -1,36 +1,33 @@
-# When is a second rank measurement worth its cost?
+# When is a closer look worth the cost?
 
-**BFC-010 research result.** Use one sketch to screen a block against the rank budget. Widen it when a downstream decision needs the rank itself. Across 256 synthetic blocks, refinement recovered the reference rank in every case and changed zero screening decisions. Its value depended on what the caller needed to know.
+**Decision.** Use the quick test when the question is “Can two patterns describe this block?” Ask for a more detailed count only when that count would change the next decision. The quick test gave the right yes-or-no answer on all 256 examples we tried. We still need to test cases close to the cutoff.
 
-## What the first experiment missed
+## What we tested
 
-Suppose a compiler can afford two independent directions. A sketch that finds three already has enough evidence to reject the block on these fixtures. But three is also the most a three-column sketch can see. Calling that measurement “rank 3” made a rank-513 identity matrix look much simpler than it was. The first experiment consequently passed the screening test but missed the rank-accuracy target. Its median relative error was 45.3%, against a limit of 20%.
+BUTTERFLY looks for parts of a matrix that can be described using a few independent patterns. We call each part a *block*. Its *rank* is the number of independent patterns needed at the accuracy we chose. If two patterns are enough, the block is a candidate for a simpler calculation.
 
-The revised report marks a sketch as saturated when every sampled direction clears the projected threshold and the block has room for more. A caller can read “at least three directions observed” and stop there, or request a wider measurement. On the same identity matrix, a caller-imposed width limit of 12 produced “at least 12 directions observed” after widths 3, 6 and 12. That count describes the sampled spectrum at its measured threshold.
+We tested 128 blocks built from two patterns and 128 random blocks that needed many more. Half of each group were square and half were rectangular. We ran the quick and detailed tests on the same blocks and checked both against a reference calculation using the whole block.
 
-## What refinement bought
+## Results and interpretation
 
-Both modes saw the same matrices and initial sketch seeds. Each row below represents 64 trials. The reference was an explicit singular value decomposition at a relative tolerance of 0.0001. The rank budget was two. Each default measurement used three forward and three adjoint applications. An adjoint application multiplies a vector by the conjugate transpose of the operator.
+| Question | Measured result | What it means |
+| --- | --- | --- |
+| Could the quick test tell when two patterns were enough? | It accepted all 128 two-pattern blocks and rejected all 128 random blocks. | On these examples, finding a third pattern was enough to stop. Counting the rest would leave the decision unchanged. |
+| Could the method count all the patterns? | The detailed test matched the reference count on all 256 blocks. The quick test observed three patterns in random blocks that actually needed 32 or 40. | A quick reading of “at least three” is useful. Treating three as the full count understated the complexity of every random block. |
+| How much extra work did the count take? | On two-pattern blocks, both tests took six operations. On random blocks, the detailed test took 109 operations per rectangular block and 125 per square block. The quick test took six on either shape. | The extra cost fell entirely on the blocks the quick test had already rejected. We counted applications of the matrix or its reverse-direction counterpart; elapsed time would need a separate measurement. |
 
-| Block family | Reference rank | First sketch | Refined rank | Refined forward / adjoint calls per block |
-| --- | ---: | --- | ---: | ---: |
-| Real, 40 × 40, constructed low rank | 2 | 2 | 2 | 3 / 3 |
-| Complex, 32 × 48, constructed low rank | 2 | 2 | 2 | 3 / 3 |
-| Real, 40 × 40, Gaussian dense | 40 | At least 3 observed | 40 | 40 / 85 |
-| Complex, 32 × 48, Gaussian dense | 32 | At least 3 observed | 32 | 32 / 77 |
+The distinction explains the earlier result. The quick test classified every example correctly, yet treating its observed counts as final gave a median percentage error of 45.3%. Asking for a detailed count reduced that error to zero on this set.
 
-The 128 low-rank blocks paid nothing extra. Every dense control widened to its full smaller dimension. Forward samples could be reused as the sketch grew. The adjoint projection had to be computed again at each width, which explains why a 40-dimensional result took 85 adjoint applications (3 + 6 + 12 + 24 + 40).
+A separate check shows why the wording matters. We gave the method a matrix known to contain 513 independent patterns and allowed it to look for at most 12. It found 12 and reported **“at least 12.”** That is enough to rule out a two-pattern description. The full count of 513 still lies beyond what this measurement established.
 
-Across the suite, median rank error fell from 45.3% to zero, with zero dense false acceptances. Forward calls rose from 768 to 4,992 and adjoint calls from 768 to 10,752. These counts measure operator work. Wall-clock savings would require timing the intended operator and hardware.
+## What remains open
 
-## Decision and next test
+Our test cases had either two clear patterns or dozens. The harder case is a block with two strong patterns and a faint third. If that third pattern is strong enough to matter but the quick test misses it, BUTTERFLY could choose too simple a calculation.
 
-**Go for caller-selected refinement on this bounded suite.** A budget-only caller already has its answer at the first observed excess direction. A caller that needs a rank magnitude can set a width cap and see explicitly when the cap limits the answer.
+The next experiment should vary the strength of that third pattern just above and below the cutoff, sample blocks the way BUTTERFLY would use them, and repeat each measurement with different random samples. The result to report is **how often the quick test says two patterns are enough when the full calculation finds three or more**. That error rate will guide the decision about using the quick test in the compiler.
 
-BFC-010 remains open. These fixtures put a clean rank-two signal or a full-rank Gaussian block in front of the estimator. The next test should place singular values just above and below the cutoff in sampled complementary blocks and repeat the sketches across seeds. The outcome that matters is a premature stop that accepts a block whose reference rank exceeds the budget. Its frequency will tell us how much confidence a compiler can place in the cheap screen.
+## How to check the result
 
-## Protocol and supporting data
+Each of four groups contained 64 generated matrices. The square matrices were 40 × 40 with real entries; the rectangular matrices were 32 × 48 with complex entries. The reference counted directions stronger than one ten-thousandth of the strongest direction. The detailed test could examine up to 48 directions. The experiment ran on a Windows CPU using Python 3.12.10, NumPy 1.26.4 and one OpenBLAS thread. The local dependency versions were not locked.
 
-The paired run used 64 matrix seeds per family, a separate sketch seed for each matrix seed, and a maximum refinement width of 48. It ran on Windows CPU with Python 3.12.10, NumPy 1.26.4, and one OpenBLAS thread. The local dependency environment was unpinned.
-
-[Experiment protocol](../decisions/ADR-0005_CENSORED_RANK.md) · [Replay script](../../scripts/run_bfc010_refinement.py) · [Paired measurements](../../artifacts/BFC-010-REFINEMENT-001.json) · [Review record](../../governance/BFC-010-REFINEMENT-001-review.json)
+[Study design](../decisions/ADR-0005_CENSORED_RANK.md) · [Replay instructions and code](../../scripts/run_bfc010_refinement.py) · [Individual measurements](../../artifacts/BFC-010-REFINEMENT-001.json) · [Review record](../../governance/BFC-010-REFINEMENT-001-review.json)
