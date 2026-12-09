@@ -96,8 +96,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 2770,
-    "sha256": "7b11b9d7610307a443156296ba87c24813a2bc1492d9e69b78935c2b2eee3e0d"
+    "bytes": 3102,
+    "sha256": "cc634917eb4ca241072b3ac04b97284cc358322006c754eaecf418bed108b56a"
   },
   {
     "path": "RUN_MATRIX.md",
@@ -323,6 +323,11 @@
     "path": "docs/decisions/ADR-0005_CENSORED_RANK.md",
     "bytes": 1637,
     "sha256": "33af0709c3cfa8cfc5855e3d6d38fd3ba37c03def2b93c676c84d554e188671d"
+  },
+  {
+    "path": "docs/research/BFC-010-RANK-REFINEMENT.md",
+    "bytes": 4068,
+    "sha256": "6a5e2ad36fdaad03d3c8f8fdf8f9b8156a0486b13fc016e91f9d725a1ec46867"
   },
   {
     "path": "governance/BFC-010-BOUNDED-001-review.json",

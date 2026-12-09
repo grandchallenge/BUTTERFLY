@@ -30,6 +30,11 @@ operator access
 
 ## Current reference scope
 
+[Research result: when is a second rank measurement worth its cost?](docs/research/BFC-010-RANK-REFINEMENT.md)
+The first sketch made the correct rank-budget decision on all 256 synthetic
+blocks. Refinement recovered the full numerical rank on every block, but each
+dense control required a sketch as wide as its smaller dimension.
+
 The repository intentionally separates verified reference functionality from research work still requiring implementation.
 
 Implemented now:
