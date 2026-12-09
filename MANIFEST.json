@@ -96,8 +96,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 3050,
-    "sha256": "37487df98673c147ef6e09579ade8e9644248efc629e270d93658ec9eb2752c7"
+    "bytes": 3104,
+    "sha256": "323753981782bfabb1c23f798a0e8902c86b08fb0901f0c5ae3aadabee645a3e"
   },
   {
     "path": "RUN_MATRIX.md",
@@ -326,8 +326,18 @@
   },
   {
     "path": "docs/research/BFC-010-RANK-REFINEMENT.md",
-    "bytes": 4116,
-    "sha256": "dd04cc1e9d882b2235d1c4a799647cf029f7a3a78f1273326c392d7c4ca0862e"
+    "bytes": 4245,
+    "sha256": "0a5bdd8600ee5024870453ce98e8fe61461c1e9afb1cdbc331060e64c9ddf7c6"
+  },
+  {
+    "path": "docs/research/BFC-010-rank-results.pdf",
+    "bytes": 75134,
+    "sha256": "f6e56809cc9162e57e8e7243b1b0b3e853593b7dd193618205891d2ef0498a26"
+  },
+  {
+    "path": "docs/research/BFC-010-rank-results.png",
+    "bytes": 206460,
+    "sha256": "97db396889112324eb792cd781ac18a7904e6feb5a7ce4196c450040af8a5b0e"
   },
   {
     "path": "governance/BFC-010-BOUNDED-001-review.json",
