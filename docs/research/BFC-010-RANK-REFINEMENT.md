@@ -1,5 +1,7 @@
 # When is a closer look worth the cost?
 
+[![Charts comparing the work and accuracy of the quick and detailed tests](BFC-010-rank-results.png)](BFC-010-rank-results.pdf)
+
 **Decision.** Use the quick test when the question is “Can two patterns describe this block?” Ask for a more detailed count only when that count would change the next decision. The quick test gave the right yes-or-no answer on all 256 examples we tried. We still need to test cases close to the cutoff.
 
 ## What we tested

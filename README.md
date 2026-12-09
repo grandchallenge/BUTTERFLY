@@ -30,7 +30,7 @@ operator access
 
 ## Current reference scope
 
-[Research report: When is a closer look worth the cost?](docs/research/BFC-010-RANK-REFINEMENT.md)
+[Read the one-page illustrated research brief (PDF)](docs/research/BFC-010-rank-results.pdf) · [Text version](docs/research/BFC-010-RANK-REFINEMENT.md)
 The quick test correctly decided whether two patterns were enough on all 256 examples.
 The report explains when a detailed count is worth doing and which cases still need testing.
 
