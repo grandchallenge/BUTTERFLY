@@ -125,6 +125,11 @@
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+    "path": "artifacts/BFC-010-BOUNDED-001.json",
+    "bytes": 71475,
+    "sha256": "adf0b64370c5d1eba923f7c307bb9baf91e4c2492bd51aa79439ff5ce0cd3ea3"
+  },
+  {
     "path": "artifacts/BFC-BASELINE-QUALIFICATION-001.json",
     "bytes": 2052,
     "sha256": "8fcde4e8d7679b9a29ef3098b5413fdf1b4e392c1fe1e17c3d49b3b11283e23b"
@@ -305,6 +310,16 @@
     "sha256": "4a61c16dca731e8e609710e07800b19084af35a46372e3fa0a62bc26070b0c70"
   },
   {
+    "path": "docs/decisions/ADR-0004_BOUNDED_RANK_EVIDENCE.md",
+    "bytes": 1961,
+    "sha256": "7a19642c449e274a1ae4076fd1343b72167bf2ca0e45488c2e4a672d77e01b51"
+  },
+  {
+    "path": "governance/BFC-010-BOUNDED-001-review.json",
+    "bytes": 1586,
+    "sha256": "57edbc73dc3ac687c05f5597c22beb7ae9327502725711eafc6e714da1a78f95"
+  },
+  {
     "path": "governance/GCL-AGENT-STAFFING-001-ADOPTION.json",
     "bytes": 781,
     "sha256": "973fcee53292b417f0dba468529f7ea65252a2c1e08885ff99d1f9850f4fe3d1"
@@ -313,6 +328,11 @@
     "path": "governance/ci_components/ci_routing.json",
     "bytes": 360,
     "sha256": "93602af409d625cec758446933ce63ffa5028bddf8eb57fb8e2bbd65eb3326ce"
+  },
+  {
+    "path": "governance/ci_components/rank_evidence.json",
+    "bytes": 398,
+    "sha256": "e036373e69ceec872c197472b8f53cbfac9cd19c11153ace736c9da34998fa6f"
   },
   {
     "path": "governance/ci_routing_baseline.json",
@@ -390,6 +410,11 @@
     "sha256": "7befdff0a00188601f49ec7c7da2f893b2012d3cfac2dffcd0072e34805d2501"
   },
   {
+    "path": "scripts/run_bfc010_study.py",
+    "bytes": 3513,
+    "sha256": "01e1a673fee96054a8e506126e987509469ee4e446c695daacc6cf7934b6d5ad"
+  },
+  {
     "path": "scripts/validate_agent_continuity_adoption.py",
     "bytes": 1853,
     "sha256": "bca1dc1d3f375dabc17249f08f6141beccc64d15001ff3c0ccd80bef14e18b90"
@@ -406,8 +431,8 @@
   },
   {
     "path": "src/bclosure/certification.py",
-    "bytes": 1972,
-    "sha256": "7b0b3dd7908900e134a36f258c746f9f1b968d13738b4b47901187f04d65c2e9"
+    "bytes": 2044,
+    "sha256": "56c4b8d021146d2ad3bed3543e32fc6f711e024909263211058dc93ebbfea08f"
   },
   {
     "path": "src/bclosure/cli.py",
@@ -451,8 +476,8 @@
   },
   {
     "path": "src/bclosure/inspection.py",
-    "bytes": 2941,
-    "sha256": "541ce2b4917b8cd0a198c475866febe8a0a63b6409141e857c4c8d0c83c7333a"
+    "bytes": 3130,
+    "sha256": "2e8c9a23ff30594f3914219fa472a8fc48ee1d9ecfdb7c8cecdc23bb238665e3"
   },
   {
     "path": "src/bclosure/krylov/__init__.py",
@@ -501,8 +526,8 @@
   },
   {
     "path": "src/bclosure/probes/randomized.py",
-    "bytes": 2830,
-    "sha256": "f30a831ca884119b2282b0155c730c816f192737fae69e66f41960af5b9888fe"
+    "bytes": 3019,
+    "sha256": "5fbdb5f3f642fa239061b24d3190d666b1243a287485e08646f89b938c1c19e9"
   },
   {
     "path": "src/bclosure/trees/__init__.py",
@@ -568,6 +593,11 @@
     "path": "tests/test_krylov.py",
     "bytes": 601,
     "sha256": "fc9b60cf761599cab5b317a59617463c74a572de804e4918567ddac88bad4aa4"
+  },
+  {
+    "path": "tests/test_minimum_evidence.py",
+    "bytes": 1329,
+    "sha256": "25932a4073a7217927837cb2b7d487af41b3657ef0d18ad5112ee44bda8f7d30"
   },
   {
     "path": "tests/test_qualification_controls.py",

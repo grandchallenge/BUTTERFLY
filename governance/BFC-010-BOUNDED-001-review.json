@@ -1,0 +1,15 @@
+{
+  "work_package": "BFC-010",
+  "artifact": "artifacts/BFC-010-BOUNDED-001.json",
+  "subject_commit": "e2067f6b627080bbebcc5161c3444c41f541df73",
+  "artifact_sha256": "adf0b64370c5d1eba923f7c307bb9baf91e4c2492bd51aa79439ff5ce0cd3ea3",
+  "reviews": [
+    {"role": "Verifier", "logical_pass_id": "BFC010-001-V", "status": "approved", "evidence": "33 tests passed on isolated Windows CPython 3.12.10. Ruff, strict typing, and the three configured smoke decisions passed. The experiment uses NumPy 1.26.4 with one OpenBLAS/OMP thread. Dependencies are unpinned."},
+    {"role": "Adversary", "logical_pass_id": "BFC010-001-A", "mode": "non_authoring_read_only", "status": "changes_requested", "evidence": "The 513-square identity now exceeds budget 2 with measured rank 3, yet its true rank is 513. Sketch saturation censors rank magnitude. Dense-family median relative error was 91.5625%."},
+    {"role": "Referee", "logical_pass_id": "BFC010-001-R", "mode": "non_authoring_read_only", "status": "blocked", "evidence": "Applying ADR-0004 to all 256 observations gives median relative error 45.3125%, above the 20% gate. All 128 known low-rank trials were accepted, all 128 dense controls rejected, and zero were inconclusive. Record the bounded experiment as completed with a negative rank-accuracy result."}
+  ],
+  "unresolved_obligations": [
+    "Qualify full-rank estimation on saturated sketches, or formally scope the observable to budget testing and report the censoring.",
+    "Complete the remaining WP1 uncertainty and complementary-block studies before advancing BFC-010."
+  ]
+}
