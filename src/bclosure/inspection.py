@@ -36,6 +36,8 @@ def inspect_closure(
     oversampling: int = 8,
     seed: int = 0,
 ) -> ClosureReport:
+    if blocks_per_level is not None and blocks_per_level <= 0:
+        raise ValueError("blocks_per_level must be positive or None")
     output_dim, input_dim = operator.shape
     if input_tree is None:
         input_tree = balanced_binary_tree(input_dim)
@@ -65,9 +67,11 @@ def inspect_closure(
                 )
             )
 
-    max_rank = max((e.rank for e in estimates), default=0)
-    mean_rank = float(np.mean([e.rank for e in estimates])) if estimates else 0.0
-    max_tail = max((e.tail_energy for e in estimates), default=0.0)
+    if not estimates:
+        raise ValueError("closure inspection requires at least one measured block")
+    max_rank = max(e.rank for e in estimates)
+    mean_rank = float(np.mean([e.rank for e in estimates]))
+    max_tail = max(e.tail_energy for e in estimates)
     accepted = max_rank <= rank_budget
     reason = (
         f"measured maximum complementary rank {max_rank} <= budget {rank_budget}"

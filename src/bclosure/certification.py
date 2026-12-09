@@ -28,6 +28,8 @@ def certify_operator(
     probes: int = 16,
     seed: int = 0,
 ) -> OperatorCertificate:
+    if probes <= 0:
+        raise ValueError("probes must be positive")
     if target.shape != approximation.shape:
         raise ValueError("target and approximation shapes differ")
     rng = np.random.default_rng(seed)
