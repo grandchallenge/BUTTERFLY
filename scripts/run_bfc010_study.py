@@ -32,6 +32,16 @@ def measure(matrix, seed, exact_threshold):
     }
 
 
+def fixture(rng, m, n, family, complex_input):
+    def sample(shape):
+        real = rng.standard_normal(shape)
+        return real + 1j * rng.standard_normal(shape) if complex_input else real
+
+    if family == "low_rank":
+        return sample((m, 2)) @ sample((2, n))
+    return sample((m, n))
+
+
 def main():
     trials = []
     for family in ("low_rank", "dense"):
@@ -40,11 +50,7 @@ def main():
             for seed in range(64):
                 rng = np.random.default_rng(seed)
 
-                def sample(shape):
-                    real = rng.standard_normal(shape)
-                    return real + 1j * rng.standard_normal(shape) if complex_input else real
-
-                matrix = sample((m, 2)) @ sample((2, n)) if family == "low_rank" else sample((m, n))
+                matrix = fixture(rng, m, n, family, complex_input)
                 trials.append({
                     "family": family, "shape": [m, n], "dtype": str(matrix.dtype),
                     "matrix_seed": seed, "sketch_seed": seed + 1000,
